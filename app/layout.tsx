@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import { cookies, headers } from "next/headers";
 import "./globals.css";
 import { Navbar } from "@/components/Navbar";
@@ -67,7 +66,6 @@ export default async function RootLayout({
           <Navbar />
           {children}
         </LanguageProvider>
-        <Analytics />
         {/* Justin AI — portfolio chat widget */}
         <script
           src="https://tryjxzfkufcybljpnlsz.supabase.co/storage/v1/object/public/widget/agent-widget.js"

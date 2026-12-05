@@ -1,0 +1,22 @@
+// Hosting van justinengelberts.dev op Cloudflare Workers via OpenNext
+// (npm run cf:build). Bouwt via Workers Builds vanaf main.
+{
+  "$schema": "https://unpkg.com/wrangler@4.162.0/config-schema.json",
+  // Gelijk aan het project in Cloudflare; Workers Builds weigert anders.
+  "name": "justinengelberts-dev",
+  "account_id": "b8f36e218f57ee77f0f5597dcb99486f",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  // Voor next/image (projectscreenshots).
+  "images": { "binding": "IMAGES" },
+  // OpenNext roept zichzelf aan.
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "justinengelberts-dev" }],
+  "observability": { "enabled": true },
+  "workers_dev": true,
+  "preview_urls": true
+}

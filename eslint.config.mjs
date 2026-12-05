@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Build-uitvoer van OpenNext en wrangler.
+    ".open-next/**",
+    ".wrangler/**",
   ]),
 ]);
 

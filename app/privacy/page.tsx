@@ -90,7 +90,7 @@ const content = {
             items: [
               "Microsoft (Clarity) - sessie-opnames en heatmaps",
               "Google (Analytics 4) - websitestatistieken en events",
-              "Vercel (hosting) - serverlogs en analytics",
+              "Cloudflare (hosting) - serverlogs",
               "Supabase (backend) - database en edge functions",
             ],
           },
@@ -198,7 +198,7 @@ const content = {
             items: [
               "Microsoft (Clarity) - session recordings and heatmaps",
               "Google (Analytics 4) - website statistics and events",
-              "Vercel (hosting) - server logs and analytics",
+              "Cloudflare (hosting) - server logs",
               "Supabase (backend) - database and edge functions",
             ],
           },
