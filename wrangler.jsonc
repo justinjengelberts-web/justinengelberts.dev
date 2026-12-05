@@ -18,5 +18,7 @@
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "justinengelberts-dev" }],
   "observability": { "enabled": true },
   "workers_dev": true,
-  "preview_urls": true
+  "preview_urls": true,
+  // Verplicht voor de preview per branch (`wrangler preview`), ook leeg.
+  "previews": {}
 }
